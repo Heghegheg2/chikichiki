@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="creater" content="Solo IGOR VOLKOV" />
+    <title>Сравнение протоколов связи</title>
+    <link rel="stylesheet" href="стили2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="full-width-hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Сравнение протоколов связи</h1>
+            <p class="hero-subtitle">Анализ SIP, H.323, WebRTC и других технологий связи</p>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">SIP Protocol</div>
+            <ul class="nav-menu">
+                <li><a href="Основа.html#home" class="nav-link">Главная</a></li>
+                <li><a href="Основа.html#about" class="nav-link">О протоколе</a></li>
+                <li class="dropdown">
+                    <a href="Основа.html#resources" class="nav-link active">Ресурсы</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="str1.html" class="dropdown-link active">Таблица сравнения</a></li>
+                        <li><a href="str2.html" class="dropdown-link">Страница 2</a></li>
+                        <li><a href="str3.html" class="dropdown-link">О снюсе</a></li>
+                    </ul>
+                </li>
+                <li><a href="Основа.html#contacts" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="content-box fade-in">
+            <h2 class="section-title">Сравнительная таблица протоколов связи</h2>
+            
+            <div class="table-container">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Протокол</th>
+                            <th>Назначение</th>
+                            <th>Преимущества</th>
+                            <th>Недостатки</th>
+                            <th>Год создания</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="fade-in">
+                            <td class="protocol-name sip">SIP</td>
+                            <td>Установление, изменение и завершение сеансов мультимедийной связи</td>
+                            <td>Гибкость, расширяемость, простота реализации, текстовая природа</td>
+                            <td>Требует дополнительных протоколов для передачи медиа</td>
+                            <td>1996</td>
+                        </tr>
+                        <tr class="fade-in">
+                            <td class="protocol-name h323">H.323</td>
+                            <td>Мультимедийная связь по сетям с гарантированной полосой пропускания</td>
+                            <td>Стандартизация, поддержка широкого спектра кодеков, надежность</td>
+                            <td>Сложность, бинарный формат, меньшая гибкость</td>
+                            <td>1996</td>
+                        </tr>
+                        <tr class="fade-in">
+                            <td class="protocol-name webrtc">WebRTC</td>
+                            <td>Веб-коммуникации в реальном времени через браузеры</td>
+                            <td>Простота интеграции, не требует плагинов, открытый стандарт</td>
+                            <td>Ограниченная поддержка в старых браузерах, зависимость от браузера</td>
+                            <td>2011</td>
+                        </tr>
+                        <tr class="fade-in">
+                            <td class="protocol-name xmpp">XMPP</td>
+                            <td>Обмен сообщениями и информацией в реальном времени</td>
+                            <td>Открытый стандарт, расширяемость, безопасность</td>
+                            <td>Менее эффективен для передачи голоса и видео</td>
+                            <td>1999</td>
+                        </tr>
+                        <tr class="fade-in">
+                            <td class="protocol-name mgcp">MGCP</td>
+                            <td>Управление медиашлюзами в распределенных системах</td>
+                            <td>Централизованное управление, хорошая масштабируемость</td>
+                            <td>Сложность настройки, ограниченная гибкость</td>
+                            <td>1999</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="content-box fade-in">
+            <h2 class="section-title">Визуализация использования протоколов</h2>
+            <div class="image-container">
+                <img src="https://voip.ru/_blog-files/2023/sip-phone/sip-phone1-1.jpg" 
+                     alt="SIP телефон" class="table-image">
+                <p class="image-caption">Современный SIP-телефон для бизнес-коммуникаций</p>
+            </div>
+        </div>
+
+        <div class="content-box fade-in">
+            <h2 class="section-title">Ключевые особенности протоколов</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon sip">SIP</div>
+                    <h3>Session Initiation Protocol</h3>
+                    <ul>
+                        <li>Текстовый формат сообщений</li>
+                        <li>Модульная архитектура</li>
+                        <li>Поддержка мобильности</li>
+                        <li>Интеграция с веб-сервисами</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon h323">H.323</div>
+                    <h3>H.323 Protocol Suite</h3>
+                    <ul>
+                        <li>Бинарный формат сообщений</li>
+                        <li>Гарантия качества обслуживания</li>
+                        <li>Широкая поддержка кодеков</li>
+                        <li>Стабильность соединения</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon webrtc">WebRTC</div>
+                    <h3>Web Real-Time Communication</h3>
+                    <ul>
+                        <li>Встроенная поддержка в браузерах</li>
+                        <li>P2P соединения</li>
+                        <li>Не требует установки ПО</li>
+                        <li>Высокая безопасность</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="button-container fade-in">
+            <a href="Основа.html" class="back-button">
+                <span class="button-icon">←</span>
+                Вернуться на главную страницу
+            </a>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Протокол SIP. Все права защищены.</p>
+            <p>Создано Solo IGOR VOLKOV</p>
+        </div>
+    </footer>
+
+    <script src="JS2.js"></script>
+</body>
+</html>

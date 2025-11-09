@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="creater" content="Solo IGOR VOLKOV" />
+    <title>Протокол SIP - современные технологии связи</title>
+    <link rel="stylesheet" href="стили.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="full-width-hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Протокол SIP</h1>
+            <p class="hero-subtitle">Современные технологии связи для бизнеса и личного использования</p>
+            <button class="cta-button" id="learnMoreBtn">Узнать больше</button>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">SIP Protocol</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Главная</a></li>
+                <li class="dropdown">
+                    <a href="#resources" class="nav-link">Доп.информация</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="str1.html" class="dropdown-link">Таблица</a></li>
+                        <li><a href="str2.html" class="dropdown-link">Страница 2</a></li>
+                        <li><a href="str3.html" class="dropdown-link">О снюсе</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#navigation" class="nav-link">Навигация</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#registration" class="dropdown-link">Регистрация</a></li>
+                        <li><a href="#videos" class="dropdown-link">Ролики YouTube</a></li>
+                        <li><a href="#about" class="dropdown-link">О проекте</a></li>
+                    </ul>
+                </li>
+            </ul>
+                    <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section id="about" class="content-section">
+            <h1 class="main-title">ГЛАВНАЯ СТРАНИЦА О ПРОТОКОЛЕ SIP</h1>
+            
+            <hr class="divider">
+            
+            <div class="intro-text">
+                Данный сайт создан в целях познакомить новичков или освежить память "матерым ветеранам" о протоколе установления сеанса SIP
+            </div>
+        </section>
+
+        <section id="videos" class="content-section">
+            <div class="content-box fade-in">
+                <h2>Полезные ролики на YouTube</h2>
+                <ul class="resource-list">
+                    <li><a href="https://yandex.ru/video/preview/16604734124533429712" target="_blank">IP-телефония. Настройка сервера внутренней SIP телефонии.</a></li>	
+                    <li><a href="https://yandex.ru/video/preview/12725547794703493660" target="_blank">Что такое SIP-телефония и ее возможности.</a></li>
+                    <li><a href="https://yandex.ru/video/preview/5322439649326817931" target="_blank">Как работает SIP телефония.</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="resources" class="content-section">
+            <div class="image-container fade-in">
+                <img src="https://www.syl.ru/misc/i/ai/363354/2175626.jpg" alt="Изображение SIP протокола">
+            </div>
+        </section>
+
+        <section id="registration" class="content-section">
+            <div class="registration-form fade-in">
+                <h2>Регистрация</h2>
+                <form id="registrationForm">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Ваш e-mail" required>
+                    <input type="number"  placeholder="Ваш телефон">
+                    <input type="password" placeholder="Пароль" required>
+                    <input type="password" placeholder="Пароль еще раз" required>
+                    <button type="submit">Регистрация</button> 
+                </form>
+            </div>
+        </section>
+
+        <section id="contacts" class="content-section">
+            <div class="content-box fade-in">
+                <h2>Контакты</h2>
+                <p>Если у вас есть вопросы о протоколе SIP, свяжитесь с нами:</p>
+                <ul class="resource-list">
+                    <li>Email: matunyalox@gmail.com</li>
+                    <li>Телефон: +7 (999) 999 99 99</li>
+                    <li>Адрес:РКЭ</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Протокол SIP. Все права cхавал матюня.</p>
+            <p>Создано Solo IGOR VOLKOV</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="infoModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Что такое SIP?</h2>
+            <p>SIP (Session Initiation Protocol) — это протокол передачи данных, используемый для установления, изменения и завершения мультимедийных сеансов связи, таких как голосовые и видеозвонки через интернет.</p>
+            <p>Он широко применяется в IP-телефонии, видеоконференциях и других системах связи.</p>
+        </div>
+    </div>
+
+    <script src="JS.js"></script>
+</body>
+</html>
